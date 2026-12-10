@@ -19,4 +19,5 @@
 
 ## 生产状态
 
-- cmx 线上两个实例（`/opt/ip_sentinel`、`/opt/ip_sentinel_v6`）仍为**原版 v4.3.5**，本资产的改动**尚未部署**；部署时替换对应 `core/updater.sh` 后须观察一个更新周期（归档生成 + 瘦身正常）再确认。
+- 2026-12-10 已部署至 cmx 两个实例（`/opt/ip_sentinel`、`/opt/ip_sentinel_v6`，原文件备份为同目录 `updater.sh.bak-20261210`）：diff 仅归档段、双实例语法通过、当前日志已各手动归档一份至 `logs/archive/`。主实例每日 updater（12:50 UTC）首跑后须复核 archive 自动生成新归档。
+- 注意：上游 OTA 自动更新可能覆盖本补丁，覆盖后照本文件 #1 重放；v6 实例无独立 updater timer、其日志不被任何机制截断，补丁文件仅作一致性部署。
