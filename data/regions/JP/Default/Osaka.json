@@ -1,0 +1,50 @@
+{
+  "region_name": "Japan (Osaka)",
+  "google_module": {
+    "base_lat": 34.6937,
+    "base_lon": 135.5023,
+    "lang_params": "hl=ja&gl=JP",
+    "valid_url_suffix": "co.jp"
+  },
+  "trust_module": {
+    "white_urls": [
+      "https://www.yahoo.co.jp/",
+      "https://news.google.com/rss/articles/CBMiY0FVX3lxTE93MnU4Q3ExNE01Zkc4VUZDQ1RtSkd3WXhPTVR4amRJN2hyZnFwaVVDWnRuTV9Zc0EzYXlYaFFvbnpFZ0RKdXYwN0tiaGN2WDcwUUtDMFp4ZXdwMHhiUHZnZU91QQ?oc=5",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MZmZWSGpHQlRfMkpPMlZ4RzBBUEV2OXpVUzBqcmVOa1U5MjdTZl9wTlZoUE9JU0hKdHhObG56ZEpKcFRJT3R2dFJPS1FFTTRRc2w2Z29zYUlWVzJFR0hTb3VOX0pKTU1SaWNnLXZEXzJsa0gzMXc?oc=5",
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEcXJwWE1ZWE4xbWpIdjEyVFptZm5SQ0tjNE1BT29WQkxGeFhreEJOVFF3a2pqTC1hT24zWFI0dHMwV3ZTdUlVa2Z3cHk5TGVFVWZWRk5JSmswRWdBQ19oLWZIS3ZzUkk4d0IyZ3g5cl96UXNKVWNCMDFnT2paMEU?oc=5",
+      "https://news.google.com/rss/articles/CBMia0FVX3lxTE5tZVVheHVydU9zLU5yYS1RQVBQWUY3U0dGYW5wb3NyRlBYZFJldzdYM1RRVVo4WW9GSmRVc3I1elR2T1hkbjhqX09TeURZOEU1ZjIyOWktLTFsWTJxaGs3VDZkUU0tM3p2MTNB?oc=5",
+      "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sU2E5X2NIcnNzdUo0M1BGZFBUTzRGTnBBODIwX2lSQ29VRHdoaktzZTIzVXg0Y05xd2RjdWdkeGRYNVVGTGFCdHZQYWlCMmhicDNmcVFUR0lIbGUyN2E0YVVn?oc=5",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxPd2kzaFRaX0RuRlRZUFlINjdfSGNfUG1rUGxrblFnOXFQM2ZUOVd0SkRlOW9tdmVIaVV3X3ItRV9MRHJWS09rNl83UWhoTURYQXJvbTFLc2hoVDU3bW5SVS1TdmZVZWk1UVF3Z2N5TDdJRU1UUVQzTHl5WnI0T3ZTLW81UjZLcTc4UGV5d2pPXzNqYWhCZEZVTkV3?oc=5",
+      "https://www.rakuten.co.jp/",
+      "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBob2xkLWRzWF9mdUZRVVprQklmTEtzWUlMMkVMMjh5NFIwNFJVaWl5WGhFTm1fQ3p4RGtnRmVIRDR1dGdoNEVaUnNyb1BhODZHb0Jmbg?oc=5",
+      "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oamxJM201RGxZTVdBUEtMdlhQdlcxYzZWMXJqNWJVclY0NlJrNDJqX3dtcUxHRThXazZvMDBoV1lPY2FHMXlsTHhyX2xpTkRsNmdVM3ZYbi0zQzZGRV96WEtQU3FxX0YtdTVfOUlhNW9PRHZobFg1X0J3?oc=5",
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fOUM5M0xSWTVndlFzWlY5aUhvQ29KckNzclJxOHdIbFA3MDZ4bm52clNqWHN0bXV3cWVBWDU0bWdyU2V0WUh2MUhDZGxaVVdob0hseDg1cGJVcnNMWjhBQUEydFEyZ3g1cEs4Nw?oc=5",
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pcWZVYWxyc3liQXlhWnJSaFNfeGtrWHN3aGpXV3FzOGh3M3llOG4wSVdUTDhkNTNwWVN2UFpWenoxclBFdm5Od1lvR2V3SzJycy1TRjZTYnNmbzdmSmZySFV6VHhnOU5qakJiNQ?oc=5",
+      "https://www.japan.go.jp/",
+      "https://www.jnto.go.jp/",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1mUnd4dEpVUjdaRWJLaVFvekdtamZCLVBTS1FTV3ZZeDh3Qmg5bUpWb3Y0cVJ1VUZWV0ZDLVVmU1M5NnljWE5tX1dmQmtreGtBUl9PQklDMmJ5SDg?oc=5",
+      "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yNktBblkzWThXUmxVdFo5ZHJPa2ZZWUhLTVN4X09ONTFHN25Td0ZQaFE2bXcxbS1Cc0dHVEk1WFhyblJVQUVJd0UyalRZV3QzcUU5bmxLeUNkbl9mR2hN?oc=5",
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zRnBKSlBiRzFURkY4S1NvZGxSZzBNQ0VDb1FYYVgzNE84V2VhQmF5aEYwUVAxT1JHQnlHQUNpaUhkV0NiWFlNQngxSko0dU9TN1RZRTh2ZGctSFRKRzR1Y1hzcVVnYmJZRWNXcmI5QmxLWGJwd18xRTVmcVpIalE?oc=5",
+      "https://news.google.com/rss/articles/CBMickFVX3lxTE5zb2Q3cWU1aE9YVktqeTJNN1c4eUxQckNsWWJCY1JsMmxWTjltT0p1QXp1Z2JPM25ESTBvTWRrTGFsTjJta0Ewc2dNLVI3S2xONlJ3blBnQzRkZjNPeUFvU3JKOEN6b1lfTHpCV0NaZ1h6QQ?oc=5",
+      "https://news.google.com/rss/articles/CBMif0FVX3lxTE1SV3g2dHJwZWkyWFh5YWhDSW1sUnNuVHJzcnJQNzhsMGVFX01kYTE3N2NJRVU1V0J0QU8ySDBHR2VmbXpBT2dHLVNmOV9FTFNPODZNVXZuYmVSWVVBTVZQa1lEaXhIclk1T1g5OXNZcjA0VXlhbU5NUTR2QzB0YlU?oc=5",
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hazBXOUNrS0hKMndlSGNHZTlLMjVVSEVvQy1CNVVGbjlDLWY4LUhYSDlhZUJGanloM2RkS0VWR2RrQTJEc1ZSYmlIWjFHQ1dYWXRPWmg4V2g5Q3AtSXpnMUYyWWYtSTA?oc=5",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2d3TDlDWV9rdWNiRTFORjlqZ3Q2cXc2Vlg0aGQ1bFotSlhEMFZuTUtRZndNeU5SNGdoRGx0Q2NtbjItdjlnQ3R0ZnJpTWU1Z1ZEUVlzRHRQaUphc0hqR2RDMlpJNm83RHlqNWxReWZVQ2pqNWhRNFo5NUV0cnNCYnNtRDjSAYoBQVVfeXFMTm82Q0kxSmkwaUFWTnJqZGNVZjJTajBJY0N2QndNZzA0bFVJWTNvLUZYSDlhV0s0QlRFeWhBWjJHZGRpdmY4QlVkYVBNdnFsdXVJRnV2OEQwcFZ3YmNUb3gtQkVYUmNVM044aDF1YmdQRld5Um4tYjN3VlhldGZvUG55Sm1XeFpqbEF3?oc=5",
+      "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBKZHAwNnYzclE2aGVacVU1cnpWWi11cXNiMWk4WDJ0LWN1VzRxTWdYZ05IcVhTUUtaSnVBNG1FZW1Hcmx6UEo4OUwtRnlzVGxTYVE?oc=5",
+      "https://news.google.com/rss/articles/CBMiggFBVV95cUxPemxEeVZEdHg2NXVQSXF4bkh6Rkh4RHpvYTZudjFTcGJ1Z3pOdGVyeUotUDdhQVptUk1URk10NDM4UHBnWUZFOXZORXZMdUpCVTNoWUdjdFFXUHo4MEphY05oVDVmTndBRXhWQVRlS1M1WFJMS2FDNC16N2FzeEt2TTBB?oc=5",
+      "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPaGE4YnVPNjRMN0VlX1hZUEFwa1VCb2pXbHlBWXdrbnBzSzJtRTNxYTU3NS05a29GeTN1VjV3c0ZBRUF5aDE0eml6Mi1lZF90NHZqS2YwR055RXMxTmc?oc=5",
+      "https://www.nhk.or.jp/",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BUkNvajVNcHZQS1lrZGd3V3lvQTdJTndnUmhtR0M5dVRtQmhSdjlFeHhnaXBSX0tpS1RTY29lcDRfQ243OWh2dGdKSi02UmlfM2tZT0RWODBsZDU5Ymo0OEhhTFBRcXEyWVNNQngxZjZHazhZTUE?oc=5",
+      "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SVzVTZkhuSy1oeXhhS29UR21SZHJ2dTU5eDFyY2F5NVhCenZsdTlVZHRBUGc3VDcyRTlIWmZBTV9vd2JGOWc2QzZueWc?oc=5",
+      "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FcVhtbUNfangyanFBT1g1RTJibjVxWnl5T0xONWZDRlJMdzEzSHJRYnZxUWVXY1hlY2ZxSmdtbHNDeFYtNEJZRDRpdDNyYlc3UWdWYw?oc=5",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mOHZOQlJ4NTVwbExCc082RGxpUlpWUEdxbkt6Z3JWV3RZMVJuT01xdWxsQ3dHWG54b1RqVklZVkJTTE5HMm44TUc4QUFuMUJNU1JKUnEydURzMjRUd3JqR1p5QmVuZENhSG1uY2R6RFQ3X3lYWVE?oc=5",
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxNemdZSlpna0NkOTVzU0hYX19RdDBxdGE0UFNMc0RBLWdaR2RmNWV6N25nXzN5NFJ3MVpvTWlGN1JfN2hWU004czk2aElpZTRVVmx1ZTdHdFlHSnVpb01qM3RHTjA5VllBMWhoaWs2ZWxMSzNPbGZENWZLX1pQQmtkVw?oc=5"
+    ],
+    "static_urls": [
+      "https://www.nhk.or.jp/",
+      "https://www.rakuten.co.jp/",
+      "https://www.yahoo.co.jp/",
+      "https://www.japan.go.jp/",
+      "https://www.jnto.go.jp/"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "region_name": "Turkey (Istanbul)",
+  "google_module": {
+    "base_lat": 41.0082,
+    "base_lon": 28.9784,
+    "lang_params": "hl=tr-TR&gl=TR",
+    "valid_url_suffix": "com.tr"
+  },
+  "trust_module": {
+    "white_urls": [
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEtoNnZHOG9rWFUyRkc5UE5VRVVKaVVNMVpUSE9TRmg1LWpWWTJCNXF5RnBVdnRpRVlha3BCWjNxbG4tZ1l5OXJmUjB0S2dKMDI1Uk1ERXZLenowZmFfVHU0b2FBNkV4RWI1N0V4QnlsX2NmMEFSbjgxS1p5MGdtakhRWURUclFkNnBHdXBvRlN0VHAzRGkxZDVHM0ZyM0ptWVFMZ2U1UVpaVVBsRmpuX0p6cFY?oc=5",
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1F3cjdsMzFoY3k4Y09xc2g0LTE1Q0UzYWRNMVVpYThyWmxKSFA5WWY2bWE3LWdDTTZmc0FCc0dIbXpwYVBQbXB6bDY0aGNCa1lCN0RKT2dhYnhGVWdYbzVyLWNENTJuVWhuUEY3QnlOTXVUTDZQUnNSVTFGZDhaNFY1UGlKVHE3MDZEeFU4R2J6c3lPTDlXWVZsWjN4Wm04endR?oc=5",
+      "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMlZCMjZrdTBZdlViVnNhaVNfS1J1R21OenZyVVlPNFlfeEVpZ2VvZDFoWjhkblFJb3Z3Qm5nT2hfRlNMeEJ6UW02XzR1NTZPVFZ1TFJNX0FNNWt2ZlJPbVJUNDBNRkpid1JrRjZuQ3p4OTJSWDIzaWgybWtPak96aHR1cnlCUFR2WEpnMWZUQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb3NSV1R0Mnh0Y2IyeklncUczZmdvUWNXVWtybEhkRWVmREQxQ3FLQTlUbWY3bWZ5OWhMMEFacWQzbFV1c28teTM5THhZWEpXTTA0cXpiM3R6eTZDal8wNTlKRXpOZWQwVElsWURMV3hJMmcyaUlkWWhtZUdGYW4xYlVNWGVqVDVNZUpqUHVDNmxLUXdHTmtDazZEOA?oc=5",
+      "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdkFGXzNnczlyZTZsUjlKSHlqQUgwWHVXd0lHX3l4TE50am9LWXc0d09uZlJXZXlpNGZUWFdSVGJsRTMwTk5rUkoxQlZoem5jYkY3RFJfeVRXYzlxT0hGdVJna2FvZ2VVU21rTlJGdjhQNk9sLVluM1Z5MTg2aGhxd0s0MU8?oc=5",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVENqSUtSZUZ4WnhrTWtpWnZDY29NTVZPdkVYRkNvZHdOSlZOOVdLOTFoYmZUNHNoVldzYzY5QVJwZmxvSy1ma25wRV9vNnJ1X2lBdldFc2RQb2E4ZGpkTUpPQlhWUzk3WjlzcG9UQ1FHUl9OQ1Yzc3RzanQ2emFRQV9QblY2MTZFRFlCMnpSQUVxX1dCTjFNbVBIcEE4TmR3cDYzNmdJT1kycDhNaTFjSFhRRWZoZHFUNEHSAagBQVVfeXFMTURJTDk5Wkt5TnJpclNmSTdibzE2Z3VRbmEwc0l5bXRrNTdfdWJ0NmNoUTRzbUVCMk1falJyNGVsT1puRF91TkhLRTZxdGxZb05tTTBZbTVxOGNSZ1pVZHNuRXBsUmJySnFibExtSzEwUFBUZ0FsNXNPa0pNVUJpNWt0VDJ0enBvOUxaSFJVM2VKMUpTeWs0Nm9jOGhZSVV5RjFXd1FRRXd3?oc=5",
+      "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdE1ZYUVuTDk4bEdQSFJnM1FWQTBXblhQQnBtLWpsWDJDVWkxVGVQc3Q0UzE5NGtSZ3ZCYjJzVWFyRV8xZURhWFNtV1NLbkc4ZkhzU09YTHBCRFloX0dTU1owMVRSd2xJRWlWY0xzM3NkcURVaGNtTDF6V3hzN1VSWXJHWGdTaVJnckdQZ045TThLc2l0Ymg0a3RpMXBwOHRfemNfd0ViMjJzd0FUbmRmMUFQQVNnbjF1akg0NW1xeXdoRUlxVUdST0JKcElRQjhsQlE?oc=5",
+      "https://www.milliyet.com.tr/",
+      "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJb0dIUmRwbEVCeEVVSlRHQllHTFlHSm5YUHJzYkZ5MlRzOFYtNFRIVVg4dDdOdXBHTld6Rk83SHNmMFVUSE1KYWw5QUVuRnNBNFJHTzFEZ2JydFU40gFiQVVfeXFMTXVpTUNaRkhydTNXSnVwNXBvVlcwU0hQWDdqR1ZIUU56NnBtWnprVmtjcHc3ZjdnUFRldExOeGlxWXA3NGNHek8zR3hQbmk4RmUxaExSWUxhbTQtdkdPQ0tUSXc?oc=5",
+      "https://www.garantibbva.com.tr/",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWpqLW1oTTR2NHkxQ0pSeGxENldIVHRRYkF6V1hqYjBsazFLQTE2cThxOUNuUUwybEtUbHZRcXpkTFNQeHF0ZC05UnhIMGFVTDlqczQ3enZPeExaNzFJVkNpOHdBMjAxUWNnNTYxZjd1NUpUNndQbDFQcm9XWkZCM2l3UXVBVWJY?oc=5",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa1hrLWpEZ092d083Q21QREF3c2wtb2J0YnBOd1JsVTZkUTE3d3B6Snp3ZmtyaGw4eGRHcHM0RUNhQlcyRFpETnZoLU1FRkNmRHlBVkU5YkQzUWVnSlpUNFJ6RDFmUTFnZ0VyQUNCNUdyZHh6anFrbDZSQkc3am8tTy03bDNocThzTk1JdlIzanhzSFJTQW5xT011VERqOUJpZUpPRjBQb2x1YXc?oc=5",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnpvSHRpNElZVGVmUU8yN2RBVGlDWklGUDJPNkNZd0RyTjFVcEswQ2E5dVNEYUxrT0pkMzRUaEotSldoZnhyMEI2Q3pGQ0Q0enJzUktKYmNtdUgzNjhReGxXMms2ZXV1SnBySUEtN1dSTXk4bHN2UEd5a3lqQ184Nk5yMS1RTDViMlE?oc=5",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdllidm1vOVlCX0lpWmUxMnU0bTdBUkxlSzlrWm1iNjR1eldxenVYVDhuRXpMT1RrSWRnWXFsbjl3dVJ2U2JuT0VPNmhXRWtnVXZ1XzBFbTBLREFrYWpmdE5aU1BmX1I4OEVmUzBVdEFQSGZvVGU5ak9qeHh4SGRYUXpieUdWMlhYNTB6Q19LdFN2Wk1OQVpWWDRtc1ZBc3A0R2NDQnBPclBvWkZRVlpJ?oc=5",
+      "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUktOS2Rwc1pDRzJGdXJ3QzhTbmhMQl82UVRIZUxPb2hvZTFOakdxaU5OUmF0YWJQSmpsdU5VMjE0N0ZlVll5Nnc1aGVQQ1hLZ2VoQjU3eFQ0bVJLeEtXUWtudEtkNzNpd0VQQmQxanc5OWhSVzlOTTduLUEweFl3Z3JYenVtZF93Wkt3aE93WVRFd0hZdnhDR0lYblZtNGR2bXFjT1V1c3AyNDZpcTZnaUFwTFhvdFFaQmxKaUxnekwyRWZjZVJhejkxVXhudGRDSWpxdFhKMWcweHBZZ2VJ?oc=5",
+      "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcXVpQ3EwRHotRGtiTlBBR28wRURKU2l1U0NKSnlwUU1Id19ELU9HQlRvWWh6eDdYbHFYYVZYLU5BQ1l6VzludjhNLXlIQXFTN01oU3BDUW96WVVLZHI0ZVhfaVpSY1dxNEpFZ281cDFraTZKODd5bXpUMFp3OVlKQUhyQW9kTFdpN1RGT28wVVRpV1NaU0dDTVY3dEFnaDlocmUzVVc3ZDg3T0ZPd1lWQVJzS1pCRVduVy02N3Q1YUpVelhDcTdxYl9uRGkzNGxkajdqTDI2a0FJbHp4d1VXTV9pNlFBdVlSR0w1VTJLTEhhTHNUTnNWcg?oc=5",
+      "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQXhqakNPTEljZnFobVZEYlNKUEdyemw5UWVZM0Z2YmhpdU5VaVZGZDVRSHV2c0JiQUtTWlZRQnQtdXFwU05LbG80X2hIcFZPUFlwdk9CaUdtYkQ4Z041d0U3dW5WdXlJaGFTdFNSOTE2b0xNMzNKM2RxQTZUUmhQRl81cG82ZXRHSTdYd0EwcjcwekxOdzRTRUdsNUlBYXdBbnFxbEJXSjdCRnBtN1otU1hTNmxPWXpxVXJRZUQwMkxzV0gwclNmcDJn?oc=5",
+      "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRFRxSjlaUDBZYVFFMjF2M2gweThkVDRjUVVPMTJkMGhyUC1XckYxTzVzc21tblpLNjdaVHZNOHdBU09faUNldVZQT1hBcGxwNXdmVC1wLWYzbXE4TmpPYWxVYWdFeG85M1ItZFdkbnUwM05BTUJiMllHR1hCR1pJS2d1S0pDZlpZaUJsdFY0a2JwUTRtaW1ZeHpfNDBFak9MVGZTTlg2OGVuanRodS1iYXc4bWRWM01RZ2xHMnJHVEtUcjZyOVJV?oc=5",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxPX2w4azJYVi1hVEUwZmdoM2t5dkptUlJLVVJ1a0hSZVcyZUlUcW1ZSURZQTR4cklYSUhNYzVQLThrVVE3WEdRR0ZCcUU4Qi1kaThYVTZTZUU0WjFtbnBRQ0VaQ2lqeGRKcEYtTHEtQ1VPRmVjRzhWWEdMRXZoMG5VZmJfdWtlbERVTmFpRDhVWFU3WUlFdnhr?oc=5",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLU5SVnBCX3Vza2VadUkydGFRenhid0R3OVhISERFaTNFbW5RaEJZS2RRMnp4Q0ZHN3QyX2N1X283UHdidG5ON1B4RmFfRWcxRERFb1hwVEhWbnAtcW9WSnJuT04xd09ONDVya0RZS05nTUtRMERGelRVcXdqZ3BISHZ2Ym0zRHdwYVhEUA?oc=5",
+      "https://www.trendyol.com/",
+      "https://www.hurriyet.com.tr/",
+      "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGcWtXdHlJdUNVajE0d3ZtVXBXZm5hQVlVMDlZV21EelVqdGV5RUV3RjRwc2d3REV2WHNzZWl2NWM5NEJha2NlWkM3Z2duYkJ6b2RmbzhqVVNfOEFV0gFiQVVfeXFMUFNaVWw0ckZmajZMM3MyTWFPcjRLbFJITW9oam1DbnNMaktQWnNyZ3l5UUlhcVhabGlaaWRZSF9tLW8zXzh1c2VzSlQ0M2RDcmdyUktEcmNOV3NXZVFRSGhMUnc?oc=5",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMVJ2Q19tbUMwTHlFR0ZiX202OFdxRnV4QWJVRFhxaUVkd1BFZkhBdHkyZnFRNzNMaVpMNHlfUnR2SGVqRzJpUV9oQ1lTZU1YT25uem1tNi1NZWZscTN3bmtRVndOa010SVF0NWd1OFZ6S0R0MENzOEhlN0E4aGFENlV2QlhZTHN0SzBQQ3V4aEdFYy02QWFUbFBR?oc=5",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNE1fTGg5SEFmSDBSYzVmb1JoZFJtUjdvVGtlNWtuaWVrWC1qcGdYWElMVmhkLVAxQ1FoR3ZsdEE5bkFqdExwN1laX2RLT2M1VXBUcEVyRzZwdGlkQWtNeWd3SjBTSzlodEJsRzNBUDhEQ2tidTNxLVplcU5TazBtMW42QlpVQmJwTjJfWWFPc1hDNllwSml0S2I3T2toV1laaWNtVzE3RkV4UEdoVkt1bVMxdV9wTWlQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HS1dRWlpzRmtiWlJ6UUo3ZWg3R0JqNmVheGlJTW83Zy0wMk8yaUd4b2U2ODhhVUtsM05MRk4zOUFwcGd1ZXJWaFd0c3NadmJmVVItWEI4VXU1YkMx0gFiQVVfeXFMUDh3MVY2RHFRa2FJWExRemxTVXNoeERXMmp2ejVTZW4zUlhmUzVyNU9TcVktN1hkUmhEU19uNVpXX2hpc3lkdnlMclZJNnpsRUZLRi1heUhidDk2OUNnQnVkLVE?oc=5",
+      "https://www.turkiye.gov.tr/",
+      "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tYzg0WXJKd0wzYkJTNGlyS1JaMnlNWU5IUFhwa1ROc3h4SkVxQml2TUc3aFBTX24yTEZHakltOWdfUkRycjdvTExYY2lhN0VzWjNTTXhyLTRiZndvWElDZFphejNuUmRpampN?oc=5",
+      "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSVNSd1RQMXVnMHZGUzk1eTFQdS1nUWlodFRhdWtiWk41Zmw0dGhkZ2dzeDZHQmY2YkNEcENFQ1lrVW0xU2VaOWpIWUQ1MzI0dzBjQU5yc0ZnY29qZ25aQUFheDdTcFVCckN5Qm9adVRoWUxoT3ZGMnFjQm5LbXp2YmhadUlSazBCaUk2Qi1odXBrSWhmNXg3OGVFRTRzcEdFX1o2XzJ4MlpSZ2R3Znl6aDRaRXNHTFZrZ3o5VWxNVkhHTEY1cU42N2lkZm1YZklVTW9Kb0FJSHNQUQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGQ1VUpwaWdCQVNuUlp1eXBMMFJ2WXV0blNaR1dwdzJBY04zTk9MOFpzbDA3QXZIVXhBVXd5NW1NLTZFem1EZFJ4RTZ0bVIza2QtYXBWUkxoMDUtQzJ4WDRYUkNiLW5kZ2NSS1hrWV8wc2gzajF6SGJrN2ZtR3BzbDZocTljRy1lWDcyaXh0NU5kMkhRSTgyWGNjdkZOek1PYkE?oc=5"
+    ],
+    "static_urls": [
+      "https://www.turkiye.gov.tr/",
+      "https://www.garantibbva.com.tr/",
+      "https://www.hepsiburada.com/",
+      "https://www.milliyet.com.tr/",
+      "https://www.sahibinden.com/",
+      "https://www.hurriyet.com.tr/",
+      "https://www.ziraatbank.com.tr/",
+      "https://www.trendyol.com/"
+    ]
+  }
+}

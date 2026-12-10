@@ -1,0 +1,53 @@
+{
+  "region_name": "Singapore - Singapore",
+  "google_module": {
+    "base_lat": 1.3521,
+    "base_lon": 103.8198,
+    "lang_params": "hl=en-SG&gl=SG",
+    "valid_url_suffix": "com.sg"
+  },
+  "trust_module": {
+    "white_urls": [
+      "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkhZa0dkMC1zajducFp6YVg2WmFhLWlEaUVLeTNiSjd1aWtUREFLNjJ3eU9qUkF6bHdJMDBGOWdhYnFDZERJczQtWkdNVjI1RGlxMnhWT2NiMFpPU1hwLUlPaTNaSWlTTzg0dWpURi1IWVJYYmt4MlozVFp5Y1NqT21KVHJjUDgwdk9xYkFnUF96V1BTMXhjb3dvT1E2M1o0OTZ3?oc=5",
+      "https://www.dbs.com.sg/",
+      "https://news.google.com/rss/articles/CBMirAFBVV95cUxObkkyOURLQUJmZmR3ajBTUzdqUml3bVFnclJleVdWSUJZX2ppSlVCTG9GNTY3VmVlS3lfYW9yVVBxY3B0SmtmM01fWGsxd3MzZGctRmhWQVR6aFFiSzNrZ1lkN1Z3bXc5QmZENUZrR3RHbVh1aUlhQWRwS2tfSDhNcl9pblNkd0JYUmtIZVhiSUMtRkoyY2piLWtYRHhPRDhUYkFSWXJpRWZkcUpl?oc=5",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXFaaEZKWFc0dXpvMEdxWDlDbHhlT0FhRkx4M0hYM0s1Q1RVMnZfYnlibFRaVHhkMWRaMXZzSHVObVVCQ0dZaU5lbXl2N2lsQ2hyaUJISTdrMVhhb2kwS3I2ZEdlaHJocWl4WDdJZ1lzamxGZnJsaDRmSmFzRmlQWnNFRXg1aGFzRWE5M1VCbDN4ekpINnRLRW9pMGVBQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdXZjUEhwQlYzeTdPV1Zlb0NZNERKYWNKZ0tsTmdIc0pialByeS1aT3U2THdCdi1iMGVyUTIweWphazExdDB6Z2p3NkxWZzRoeWpnWHotSkNpTjJ2bEhWWUp4S2ptNnJ4ZnpNSWdMbFdrbV91Y1VXMlpWZkNYY0VHbDVtc1hBWThjcGZLREZaMFZNbW5KMDVLbUdZSWNZUGt6UXdkS0RWUQ?oc=5",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU0VrTkN1MkFwM2xCOTIwNWx3QnNHcHcxeU1HUE5NM2p5YVlCdXV6c0tkTWJOMFU3bTdjVUs1UFNmTmc5aldjcEdZZWgwTWJhRWJHbnpFVEhmV2ZjNkpLeDc2RXdBcC13N2E1SVJWbVlEZHRZRURIN1dEcnNuX2gzcHV0ZzJnLWt0dGNzYTRJY0xUT0x2a1JLOWtORGpLZkZrMW1UVXhaS0xFdVVFWVpmajNxbkU0UQ?oc=5",
+      "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcWFmZkhtUGhKU1FYakZFUEZVUGw2MGcwa3VDUzZnMnI2N1pNRVJOby0wMTM1OC1hY2x1M0ItQmF5cHBVZlEtZVIxQjRLbkxTUk9qSUpILU5IN1llNm1MM01FYVhLME1NbUg3MExTendPbjZTNW91a2VRWTlSbEVkT19VQXpidGlmTDM2RTJ4Q2g4NU9OWkQ3bVp0ZmNhUlhCbDZ1VVBhWjY1SlFlZnE5MkNhZ1QycW50ZTNBeUZfdVpyLVgyNkNWMlNvUWs4V3fSAdQBQVVfeXFMTUc5dmZBTHRaeW1lRVEzX1pkdG9hYTBENXNQdWROVkd6a1ZXdXhOYVh1X2VIdDdEcE1lLS1pcExhcTluTnc4Um1xcGR0TVpyS1d4YVNQSlRLdUdVTGtRSFZnTjg4UGpabFVZM3FHRXNCMlh1anNYbzNEempab09qUkhValZWY0diS1RSZ1RhVFpJRHBWaV9XQzRFTWlLT0FGb1VBNl9yNmxFZEo5ZC1wX0VaRXc2R29xSl9WT3VlbUR4UVZPM0cwQ3BGS0VOV3JjR0VQdEE?oc=5",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnFPY0NGVGNHcktvSVlrY1l4M0JRaVdVUjBXakdCRnQxWnNEYWdIS2xxbGlvX0JqeFZZR0FPOW1HbFRUelMyLUtyanhOZjh4a2NCMEFWS01USE5OV3dKSlFmS3p2LWJmUW9BXzEyUUpFd1JXSW5tMmIwWDdEelZoSl9kb2FHZ2owTkhLa2c1bnRoaE8wUGdET1Z6amxXSjFxVzNnNDNLQlJ1WFNkRnc?oc=5",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzJBN2hPQVFnRkpyUHNqcGdzYmxRMW92T1VSSUtLT1RBTlBBMzdNWmxZUlVXUHY2TTkzQV9CcXVBMi1UVnhlZHBvZzhqZnp1U2ZsRzM5dTI0S0hHV1Z1NjVieW5kekxnREJmQk5DZkRTR29JSmVtZ1EyMXY0S2pIY2VMN3lUZHdNZzdRZDlfblo4bE9RV2luTk1zN3djUVJKaUQ2eTZaeFc?oc=5",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRFR0SVlsS1NDbjNxMGE0ajEzZmVJRk5HMndZNWxDc25OdTdjMkpISDFsaTIyRXBGRnZoQ0dsZXhwZnJNQkJSbDlhUFVnV3RxdXQzR0U2VWxBUC13WHI5bmM5LTZsbWlwcDF6UlphTVJkU3Q0YzE5MUMxT3pVX29KUk03VmFCU0FPQ2JpSWhOV3p1eGprYlNqOFAwZw?oc=5",
+      "https://www.fairprice.com.sg/",
+      "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGJLdU9rUnVwT2pnUlJ4S3NidFhFbVRuV0M1NnladURRTE0wUzJyakYyQkZwZk1WZDJpNDl2Xzh1M0Y0UmxJenJzRTBYTDc1Y1BZdXlPUVd4VjdiODNtSzBwMi1udHJhUzJzTTE4VkNvMzhHSngtbmtVUnRyTlRMcXliOFU0VnJJbk85UzYzWGx1YWRXMlRMTkR5SEZreVZ4Z3VHTU44VHFnc1ZyUXV3Wk9ZT3RMaFd4?oc=5",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTliSUxDYWd0bGRKZ1oyYnRFUzF2TGJUYW5WQ2d6ZVExMlBHNkJWRmtqb2pZdENNSjlGbk9qcGxscmNCdXNzdUI1c2VJOFNXUGlBT1BxeUpKT0JmV2JPcUVNS05pZWF5eU85bXdUSGlFNlpGa2NLTTRPTW9tSm5PcmhfZ1VWOEdzR0VlMENoc2ZSWGVsQUVRbmVqbktITUNkSXZXWnlYNFB3UQ?oc=5",
+      "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeW1Db2s1QV9QTGtIU0NGQUFuWEVVbGVUTzByNnMwR2xfd2V5cHlVTGFuTFdqd2xNQ3RfRzUxcEZ4dlA5VlpKMi10VzJhTHZmY1g1YXROdWMyeGZRR1JTdFJCLTNtZUVVQjJ0VFdpWGkyQ2ZpRmpMLUVYVDVtaDhsWGdaX1hKQms?oc=5",
+      "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSi1lQmNidm9hVFZyUEVtXzROYmpSOFM2eEVsRXZPa0VDMlNCQ1hLal9sWnRHMTJtelFReFdUTFdZQ2dxdHVKTnRQU0VTWkNmVTM4VWpwMm5hTGp3SWFzMFlHOFJTeVAydWNfUnFCdjBnazdVYUJMT1lTbkxSUWhhRkx2aE1NV19ZWF9VMTVobzVUdmRDaTFWV1dvNEdUMGhqaHdNM3NJWHQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdEx1SVo5VW9RZkkyV1h0MGsyQ1RYZS10UWg5Y3hWVWdWRjRSVTBfSWlRNXk0c0FJVzFIeTFacEpqTmxEQndrLXNiRnpnRUFISWU2bTVaRlY1LTRiZERpcmNqLXJUWnVuS21fbkJwRTBFWUV0Wm1MWG94OS1VdnlOZGhDd1Bvck9M?oc=5",
+      "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMDFsSEZqZTRhQnFJRVJlX2Z3SHlMbXE4Qy1qWHRYSk5PMjd6Ny04WC1iR3lGbTFIV0VPc2t2d1hGZi1XSjhBbzJXTjlOcUpUQk5UX3RQRDRFc0laU0hpMDZvYzFuU1hyYUJILVBkMklPZENEVm5EaXRKdmg3cTljYWZhbTZfd1RucEFRdXo4dGxqS25mRVZaQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMingFBVV95cUxOR25BeUp0UzFVQkhBa1RmdVRyWVJPS1NzblNYVWFWR3pDeTYwMzhHeXptRER3bkNiX3BfdUdWeTMtMmU2ejVlOEFpbFFJRFBMazJWWXVaYWxRZEpLcGM1RzM3QkltTW92SFNWMFhJN0h2dzV1QXVHUHZUSWVKT1R1UDZmUE5IMUdPRmRpdUx1THl5S0FoX2VEQXFFVzJnZw?oc=5",
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMFl3M1U0eXhseWl2V0VNUDQ2dE9qQXdBWWtGUm5raG16aFNHZDNrWm9lak5NelYxaEgtTDJmNEFuYmRFeVRIdExpTFJkeW1pT08xS09KU0dYOXBJZmFXRnFCN2R6Z1RpVFE1eUYzek9MWEJqSnhBdFUxR2I5LTNoOU9jRFZsQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxNczJZOXc4S1N3TDF1T3pxUlRTdFUzVENNbWgyeEphMFJvYXZPclFmZkhPdFcxMnVPWEc0QmFoYTBJRWFjVWxkQVdlU3ZyaTZIT25uXzBCZVZlNV9IQ0dKMHR3RlRtbWxEYjlwdXhPSWxscm9aZXI0bG9CYWczaDVnbFJqRVhwbGMzNjNheHFZQ1dnUQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQzBUcl9FczdPcXJPSHlGUER4RlBwQTlhUEhZM3M1YlVtdENBWHRXNWV0RnZQSXYySlBUM1lFQ0JaWUI1ZENNcFo1aTQxSWswTlJmRXpBUjRTcUk4Z3VseklzM3h6UGN4TEd2NnRvbmF2cm1NeFB4VzdNd0FaVnZhMFBwV0FmV0lFRm1iRGtoSUZVUzBlcnEyZVY1Z1RXTlZJS1pGQ2o4aGU1bm8?oc=5",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUkhfX0xIbVNFQVEtM0dVYU92aHZsMGVzdXVDdkxFNnlyR1g4S2IzS3pYRW5NMmp6MXBwb0JOeHRCUjhfa1UtQ0pMYjJkQkQxZ0V0Sk8tWHYtd2o3T1h3aUVPOVJIVmNOdmh5b3JQV09OVVJYWWtXNnRMSTEtNXF1M3FTajBFM1JUdnpWQzd5cEZ3emhlZGc?oc=5",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxNN3JodGFoa2o1VHd5S204d2RMOVhfYV9SaVQzdDU2bTNZUWNkOWdvMXQyXzNZb20zOE1kc2RLZHJONHFnMWN1RWRBVG1lWkI1R3ZDMTkyS2VITjZUUUc4cXBpYWZHaThjcFVTZUpaeC1NS2EyMXpBUU5JQ001NHd3UXhwdVEwd3VjSWZLVXFrakVSb0RKd0MyZWFndmVPQk05RG5QY3kxTEcyRmNUTG5WU0g3T3hKZw?oc=5",
+      "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3ZJRF9pRDhsUkNNems0cEk2b2laQ2tmOVBITDdCOGRDSkpvbmhsNlM2M0NhWnlEbDhGWV9GUnZIT0E4WWRjcV9VaTRUTkxMbjd3SldWVkpFY3M5NUQ2cjUydmR2SUJQZTZXcGpXTEVsanpPVE1NTmZnaEJhTXlmNVpVUkttTDloQWhRZzNYemI4Nnh0ZEtVMmh0T3hJeXBzZjMyejlPLUF0VkV3N3c?oc=5",
+      "https://www.nus.edu.sg/",
+      "https://www.cpf.gov.sg/",
+      "https://www.gov.sg/",
+      "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVGoyeG5hQTl4b0FRUE9CZnlBWkdEVms4TUtha0MxUUxQbTdGZzZ1S3pick45VGp2azdhZHp5VGxtazJ2Vm0tQzJaLU1ybmIyREJoNzJmRkNuNzloaU9uWXlDa0s2UVFDZVVTZ3dDNW15dmt5ajlWNTF1czlBMUJ5M1hkSEpMVXdnX0xnSEdBTTV2MkdGT05j?oc=5",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGpaTWZvaVNwRmNHZEJSYm5oVkZEanpaNEMyLXlEQUZWM0dDSVVycmxLdlJXUXg0MVlCVTN4SUptQ3pqUWg1dlVYV1k3aTgwWlhYMTZHcURfcEZZR1BydDNIVVBQbXhkendYWnRzbWJSbWVndmpyYnljV3ZpVlE3X2dmNmxPMjYyMWJQQ1VCUWs1RmR1UWdIY1ZGTXRiNzlKbmN1WGtBX2Y3TG5LUDBfVW1Ud0ZkVWhMbWc?oc=5",
+      "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uNzdHZ3dZU1NyUy1xVjVSUGxHaV8zVXByYndvdlllZHNiLW9aVUdwVFNINFFSU29ncDYwb1lyUXh3blVsNENRMENYVlBpU3duNUhzU19qa2tTNUJaQkV0dllUWTg0b1R2QmFwVnFkX282ajlMeV9F?oc=5"
+    ],
+    "static_urls": [
+      "https://www.nus.edu.sg/",
+      "https://www.cpf.gov.sg/",
+      "https://www.iras.gov.sg/",
+      "https://www.singpass.gov.sg/",
+      "https://www.fairprice.com.sg/",
+      "https://www.dbs.com.sg/",
+      "https://www.gov.sg/",
+      "https://www.shopee.sg/"
+    ]
+  }
+}

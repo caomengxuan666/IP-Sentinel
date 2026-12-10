@@ -1,0 +1,55 @@
+{
+  "region_name": "United States - Las Vegas",
+  "google_module": {
+    "base_lat": 36.1699,
+    "base_lon": -115.1398,
+    "lang_params": "hl=en&gl=US",
+    "valid_url_suffix": "com"
+  },
+  "trust_module": {
+    "white_urls": [
+      "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tNi16cVlvMnN2YWdPQWdTOVdLYTFYVmFsRE5haGxwWS01blp5eFR0R0JUbi1ZMHJkRk44bnY1RnVrM3QzczI0RjNydDNqUTc1Nnl0QXp5ZjIwdw?oc=5",
+      "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZTVqUGNrNUhhQkt2d2tiR0lOcHhubDZjc015eVpkNlB2QnZhNXYzZ3VPbDZkNTBIUkEwQ3k1RUZ6RzBOZWo2MWFWcVBQOFRMU3JSTGVqVndxMWh3bFZWckFIdmVydXhWSnUzVUtqdDB1TjNrOUNzSEV2VWQ0cnV6dXlnREFJZHNHLWxvWXRxNUd3U0lXQVE?oc=5",
+      "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVEhBdzlOMkwzdnVHNTJYYndUX0x3c0lHeV9wUXNfdEJLbjdMcDNQNUNWeEVVaDQ5Z1RlRXljQUtMME9hQjFUem1NVm90OHRCa0JTTlJianVFbllTV1djOUM4VlVfem94SWo0cm1mV055bHR4V3hhQ3RKc01GUWMySDJneFZMTnZIQnFHYjhWeDVLUmc5WDlQQlVFMTRGdjNtZmo1UktkTUxVbVdiN29ZZHAxdnVSQdIBuwFBVV95cUxQTmZzdG1HVkM1RFJzZE03cDV6Y1BGbVRGRkhpckxSWjNzdnBueUVpOW5lNjBUbG96STFRMVkwLU5xTDhNUEhNREhRMV9HOWhEYWJ5Ty1lT0dlMHNpSmFvMjdYMC1MNmxaMjI2eDEzY2pTMExXcGlmS3c0WDZicEh3ZUdWVktfUVBwRTBXLUZlREVQMThXemtpYjVzLU9iUHJVNGd0bnZVT21iRXUwamdSMjR0Z3dLXzY0eWhz?oc=5",
+      "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3BXcERkQXo0QmM2OV8xUHlpN0R3ZDc3ZmxmMElVTXlCM3ZldmdadGhQRS1USkVJWEFIdDgySVREdjY1R3pISXpXWktOQ3p2TGs5UG9tXzY5N19HZXI2bnBkUnJaT1Z0WHRlMkpNMzBQZ2FPM3hfeDkxaEZMaXhzU2twMVlQYTNVanZhYnJ6emVsUXNUb0hUQ3FJdml1NWpIR2pQWjg3eGtWVmlBWGVjSGg4WlQ?oc=5",
+      "https://www.usps.com/",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxOczd5eVpGNmN0MkIwcV9pREU2SEhfZG5qaVhvblVqN0x6dGFhcF9iT0pucTFXeF9FYzI4Nnc4a3FWWm9CZndmS3Zvb21tWUwwRHU2aEdZcXlqTVhOWTdlV3VsMWpNVDNnTHlabEVWWjRRUGl2dWFQSXhFMG51ajdsSDdJcTd2aTczYjFwag?oc=5",
+      "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT25JMVYyZGQwbzdtSDZtZlozWTZKUEc4Z0Q1VmdzOEtCbTZyekxLdGRFVG9QdS1JZDNWclh5NUlVRXVPeUNFMmlua2ZRR21GdlU5N3RYdHUyTlM3dVJ4WmYzR0VyOVk4WFZJNC1WRDRucldLWkI3TWpvMmR1NlZkZmxyMUctZzNy?oc=5",
+      "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFdYY1BBZ0twUzM0TFVyVDRHUXk2OXdjbC1ZdXNBb3RyYTRKUVYzV0JJVy1LbVdGWXpIUVhiZTZhZE1MdWdQWmFEajI4NGRCRTg3UmpScTJna2x6NDVLZXBoUmJIdWtkTnFBMEdiV3NPUllaRlVvZkEtaElKNGdtMG1Cb0JvNURIMGU0NDVac1R4QS1lbDVnbGZUei10dXlaOHRNOEZRbGswUkNTSVYycTRFSHE5cE0tM0E?oc=5",
+      "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNjQ3Zm5RZUNoX00wZWJ0djJlXzJuWXN5Y0RTZ1h5RWMxaFBKYV9oanJvOVFfU0JhUFltUVNjek1tdEtCaGJrV1NDS3lWMzEzWUpvTjRyWU1qUkd0TDBhZjBsTXBockVacVREMS1HRXcwaW5tU3NJdHJ4dFFfOEFzLU5QdEZXVU1BdGVn?oc=5",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPXzY5TnhHd3VBRWRDdkJRdUdTMzhjTllyQU9INHBwREZ6cU5wcDVQSWhLM2VyS2pkU2FFU29KcW5vaEZ1TlhHSUZ3TzFXMVZNUDEzVEk3RXlhNXEtZW1oQ1I0YWtfdVRHMHFXd21UTG5OSVNXRWtQaXR1UzV4VEVDN0gxdWFfTFU2SzJUTkJQVW5jdTF2UGxmc2pJTmVlbGs?oc=5",
+      "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYk1wcllwMmtDUlJPUTVWd3BLSHVfOGdMWDZhY0IxOERSNk9Zd1I2QXY5QmRfcWNrVGhoNk5NcHpmaUx4VDAwVFdmejIxUERKa0YtaXdRbmhxOTFvYnJmQW1LWlEyZTVxaWJ1MXhBV01zUGNzNUNJbXdqWlRIUTNYNHh5ZkZqOTNnWV9YWFZkV3B3TFpKUFBEX2hJMHBPOVRtUFl0bFlYWlNyaWpMM2I5RllrQ3d3RHRxbmMtWHplNFd6a3dvRlRsbUVaWWZ5TjgtV3RJc21PTjM2QVk3MHBr?oc=5",
+      "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcTNRYm9rREZkZWZUVTFPaHBSTUhJQVpQR1ItU0p6d3BBZ29tMzhUcG92WlkxWExnNHF6V0tCTXZSZnBEVmtJUXZESUpLWVR1OXR3WXlacmRwcXZKQUtTTFhuNWIzYkRYWlE5QUxzNko4R0NuMGRjbmFLS0lSUXBaS281WVFzNndoeUQ3V1RQblhGNnBrdnRhdG9lMA?oc=5",
+      "https://www.bankofamerica.com/",
+      "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2NTbXNOQUZnVFVFd2VmcHFUVVV4TEkyMlRQU3Q0QWNSZWg2TGdKSlJDb2NfcnFocm50ZnhlZkozcDBISVlpZkpNTW50Qm9aVUhfcjdtX2ZWZUhWbU5SQWUyZkxxQzVUeTRZU0R5cDJ0VHdrTzJzVmV2OUMzNDRobE9XcVFUVDhhRUFicFdQWVlNMjRoT2hoUDh5RXBGZkU?oc=5",
+      "https://www.chase.com/",
+      "https://www.walmart.com/",
+      "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWx1alZncnljdXhqN0FrWW9tM1F5bkZBMDE3NElMZW43X1lZdzlWZFAxMGUzYS1SWEZVdzhvSEVZMkhOVVY0bC1nU1o0STVySjNLS0VFVjV3dTNUel9HOXZfR190bWRVWmw4WlYzbTlqOV9GMWpKYklxWmxjVVNGWmpLSHVWSWhxazdCNmoyYklYNnlSMG51OExNWm9PQlpIWWVaeEN3WUtzZ1FjRktJ?oc=5",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTlROZExaWGNJWVQ2N2hNNXNENVZtdHdEUktIekNiOEFjazFqaEtUN3dtSURqTUc0VWZDcU9CUmVkZ0l4cS1BVTBfNko3Qkk4VjdUTml6Wk42Q19xbmczTjctRk9RbTRXV2VldEs4NEpoSzJyb29OVThaVFFsaDByNWtwQlRfOGtjTTBVdQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zWU9HNUtmVGt6TDhqUUxxX3ZYVmpaVUhpMi1PSkVMbEluWEdqUXV1RGVJSjMtY0NUS1FRTng4ZXhTeTJSRkJKSEZIRThtbWc5bEo2THdfVzlpQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY28yM1dpQVdRNW51eUJqTXZCMHNkRnhWX2EyWFNsSnlqZ2dNV3dtMFZQQUVrUFFqb28wSXEwZlpheGYwMGUwTkd5UU1mWW9yOEJWcWFTZmdfZjVVWEFLbGpqMl9DbFhOemxjZl9PRlVJZDcteHlOR2pIQS02TkpyaEpPTVh6SDlWNHfSAY8BQVVfeXFMTi1RZlprXzhOdjlONmlaTTlqS0M3X3RLUzZMR01mQ3VnZ0M3dktueklMZVEwaG0xeXNBYnhoSFMxZHkwMEVReUdVc3NvNGNwcll0MWhQS2c3blBybW5rVDFlSzh6MWlDT2FQOE9KSlhoazA2XzAyX1BHeHVsaXZZVGo1d2tfYkJ1ZjhsNUwtclU?oc=5",
+      "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX3dDWmIyUTMya2JSc0d2X29GS1hENk1wc3NnYW96NmRQWTlVTnZ3czJneDBDSTl4S05PM2RDNVA0eXp5OE50TXVGMjhIVy1odkFRLTlIQ1NCY0VlVWI5aVE0QXpWelcxbkNLQ3dmVHZqSy1XWWF0NnFGQ0pMSkdPcHdSOWxEUVZBdGFfMlBJOTd2dw?oc=5",
+      "https://www.amazon.com/",
+      "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYU91VUx2bDVfM1V1NDN3eGYtVk1kNzBLUEpUS2tkcW9ULXV2U0NqaVdEUG03aXc2SVd2Q3J4QXVtYWlnbFRpQWszb19mR3JqWTh3RHlKMVZfeTFwalZxLTJMRGhSbHJVeHdHUjlTOVBDcklqVXdLcDYxbXk4VW85VWZpZEhRdHNNTzJiemtnUHlESWx0LWJmbVFQaHVTVzBqbmZRUFRlS3hqN0hWRVkxTlVXWWJDdE1wTk02RUd4cmxKaUU?oc=5",
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTG9RcjlNRlk0SE5lc3dIbzNzQmR3MUJlZTlOelVFNzdCeVB5Z3hySzNPRGNkZ001aGgwbk5YVmlBempRUDg5Q19TZ0l1Zlc5TFlTeHcxUlNWaWc2bXZ3MzF4MGdxOWp2N3lHYXo2emdWMkNVWmhkX2I0SEFHbk9JYVJlMVhqS1Vjc2FvVFlUQ08?oc=5",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQ3lMNk41ZjNONEZiVmpqRFVXTmVIeGU0bjIxbHNheWlHLVNqSFNvMEstQ0hGUlpLOW5FQWhlZjU5Sl90TnhPSWhQY3JrdFZkYmR6ZURGOUVNVGRqWFdCVjdINl9vbXg1S1RId3NpdzczMG5Vc1N0ejVCaVZid0ZVamtRZ0xWRVNkNHZfSnNZMkJvdnZIQ19jMFFZMWttcmFGOFFldTM3dXU3dw?oc=5",
+      "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZExvZTRSTkFnTFVPb1htOGRmZlhSRnppY0tJM3lDZzl4R2kzMDNjeUxjczhXSmNhR3NQX3pRYjdYQW10eXJ3MzhYemFhV0QxaXN0UFREVlBiUURObjl2T1Nmb3FFcmM0ZTg3dDJXa2EzbGFnSmtBUF9wV2hfcXVwd2xlTDN0WWt2RTNUNFBaRHJ1RWJuVFYzcDBNQ0xFQUlER2cwRHhwYnJwQQ?oc=5",
+      "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU05HWDRxTjVFVk0xa1lQUTlLa2J1VkVQSVkzZTlvM1hXa1ZaX3JwNmk5amFZeW9SZThmS3FraEptbXJCODkzZTFSd1g1cTZyZ1MzOEZKVG0tcXVXRjZnN0lfcUtMZE9US0tLaHF5ZmRBTS13cjBXaHB4ZXpqR1l0X0NXdWtCMHJ2UTFEWQ?oc=5",
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTFBQLUJiZkJVd3E1YVJFekhxbjBlN2ZlMnFKd2VHVWhhcTNHSmVWQkNKc1A5bGhVZENYbUloSmZXckg2TmVxOFpHaVU0bUpGRk5XdDZOLUtQN3BjM1pMd1AzU09EeWE5VG9uQThmOUtkeVI?oc=5",
+      "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQVpaRlUtV2U3Qm1ITjFPc1JKUkgwME5FQkM2LU9QakRfdUxVWkV6WV9vZmlHcFVxcDNZTk9zcE9CUVU4ekhnRGZOX1FsbnpteXhDNjFDbHRSdEZwYUNNVVZhUEJuX1pQN3dSZmFRM1AwdGxWbE9hRFNCMFpnbm52UFpXZDFFWmJBazJRRDNOLVFVQTQ1ZExEUDV4djU?oc=5",
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FWmIwMWxMM25kOEd1d2pVLUtZSEdGVFllRzJ5SEpDcVFqSkFkUEdjSzgwSElrNkVfZ08yTjB4bGNaUFRQakFlaGtWRDZ1bzltdXI2UHY2X0Z3aXlZaS1NbzdUbjRPT0ZOZC1hUjVSRDdNYVk?oc=5"
+    ],
+    "static_urls": [
+      "https://www.walmart.com/",
+      "https://www.chase.com/",
+      "https://www.usa.gov/",
+      "https://www.irs.gov/",
+      "https://www.bankofamerica.com/",
+      "https://www.target.com/",
+      "https://www.amazon.com/",
+      "https://www.cdc.gov/",
+      "https://www.usps.com/",
+      "https://www.harvard.edu/"
+    ]
+  }
+}

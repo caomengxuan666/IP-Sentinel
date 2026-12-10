@@ -1,0 +1,53 @@
+{
+  "region_name": "South Korea - Seoul",
+  "google_module": {
+    "base_lat": 37.5665,
+    "base_lon": 126.978,
+    "lang_params": "hl=ko&gl=KR",
+    "valid_url_suffix": "co.kr"
+  },
+  "trust_module": {
+    "white_urls": [
+      "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1cFF5eVBBMFpleEN2WFdBLW5RdGR1a3IzUkV0NEVncnJvbWI0a29sRDdmOWNHbGxsT2xZdUdnNlQwLXZlZ1VfdWNrYVFWc2M5cnhvaTNiSEw0bDlfekFncHAyN2puR3JiTFVSSVRYQlVHQkpr?oc=5",
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GckJjelFoQnlmXzdlT0NiSTdBOGxtQzBIRFQ5NFJvSEtOVDBxZGlpa2tDeUs0bFlnOGFhOHNqZ2FSVk01aDY2cnpYUk9sVzRHY3B1Y1ljN0tLbmZWRzJuVEY0dE1nODRfWjhkRw?oc=5",
+      "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wY0ZuaTBDQ0RWTHhjUUs0dGxkSkFnOENGYk4xT3NkMnBIbGowdk1aRVdfYmVIV0VJTC12TXQwWTBXN1RYbWpMcE9qN2p5Y192OW1F?oc=5",
+      "https://news.google.com/rss/articles/CBMic0FVX3lxTE00cER2Z1dfLS16VkRWVmxqd0RUN1JyUGhLU1JkWTRsaGJqYTFlY1ZfT2tMWU1oQk12NXBGZFVJaEZsNmxwMDRtc1N5MTQ4RUZfTy1tQzRFMjVQblFHRWRkdzJ6MzZkMGNpalliY211ZTFSQjQ?oc=5",
+      "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40X0k3dzA4ZXU3N19LZE80ZHp3YmlxNmZKQnZua1dVSG5QS01pSnNpaks0YlhfZTdkaXhCT1ZrVTJQdEszcXIyVC1GYUtsaFJiY1RoSmlCZWdEaUVU?oc=5",
+      "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jTjVVOUt6R28yaVMyamxLX0RaRTRtWXF1ek1OTGVzWlRpMlZwS3R2bVBjeHAwdDhrb2gxc3hES3ZWamRZbDRYMkVMUFR2UU5Ibm44T1dPOUpPeTRMT0RPaUNkNHV1dm5FZHZnNFBR?oc=5",
+      "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Uc3VjemdqMXBGd1diLUR3X1EySjNOSFZDbHVDN2tYWk4wLWhKWWdlT0txRXdIUGFiQ2g2bFltanoyMUlNMDJCVllwcUZteDg?oc=5",
+      "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83TWVKdnA5MDI4M0JSc0xLS2tTLW1hRmJMQlJmY1NsQUVTbWZiOU9kM3BfQXpKX2llMU8yTXZxdkVuUzgzQUJ2SXcxc2w2TmFpbWRyQTU3VjU4Zw?oc=5",
+      "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UdVphM19YbFFOVzhqazRRYXVrNlZzVGYwRWlsVU5fb2Y5ZlI4RDA1bk5VU3h3MVdySTl2T3dBRVBzWTdPUkFPemdlX1ZReVlyU3Y0Ty02THYxZE4yV1B6M0s2VzhWVDNJSk4zNEwzNXY5aUhoSmfSAWZBVV95cUxPMElfRDNhVmFvZjdocWF1M1BUZmtyX0FQUjlHMUNrZWNoUFR3TmtoWGJ0XzkyVWp4djdzVWUzQUhQcFQxYUxhcXRJZWp0djNVMTdWbEZzWnVkdEVRN0dDOW1MSEJIeUE?oc=5",
+      "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tck9idEdSQkNBR2FDMTVXYzRBS3k1RzNmNm5WeWtOYTNYZEVTODNzWE1xa253V1hPZE1zNi1ZRVUwYXVNeUsxV1dwWWNkd0pob1E?oc=5",
+      "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96d0dkcUpyZWxZeHFobXhGdE4tQWFyeWNZdVN4S0hrMnpKY0UteVJ4WEVXN0dpYWVYemd4SjQwcGhKb296alNXV291bk1DX28?oc=5",
+      "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSklnSUp3Mk5NWHdiZ3pZVHdiT0QtQTN6RXhCNUZtWEFHbEpScl9iaHFyNmxHSWRnTGpvQ2NsVVFnNHFhYmVIM2lXVnVSbWkzRHJpSzZNYTRBOUFuQVlESHppVFlKRmtlUmI2SW0xMXFxd1RydlhRcGNvY3JWLWl1OFNFVXVndw?oc=5",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XM000NDJ4LTk1d0RBOHczbWlJYWZadGk4bllnZnpEVnZqMG5BZXlyMlgyNGhzenRjQjhlY0RnQk41R2hVS1pfTzQwSDVSNENuWmp4clNjdFhfTjTSAWBBVV95cUxNeXJkNktUNXlQRk9NRlVFaVVLNDBBakpJVzhYcFhVdGViZllJbl83TlFxcERGdi1xdkVqWEhHeHdwYUQtaEMwb1p6SjJrM2o1ODJHNlhDMFJSTkZORzM3UzU?oc=5",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qTDU1aGRwVEs3Mk9NUDBZQW04R18wY0o3VmVIbmNiZ0c3azNLY01OVjVnWlNTc2hHc0hVcnFPMXVEdEdXaFZYUFpSbk5sN3hXb01sQXk5OTZGeVHSAWBBVV95cUxQb1pOY1NhdXRXNlNhQzYxZVdBdFJYVk9lWEZPanJEcmoySWloM1ZzUUp6bG01a1pDcmpYTnFtdXRTc3Bxc09NSVh3M1RIdjFyVjRGa2FMeFVRdU9VM2NkYmI?oc=5",
+      "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TVXNwV2lTeGRsMVA5MmJQZE1HYnUtMDRjTUc2aVhmaEpuSmItZXE4YzhDb1pKWEtvbzAtYmQ0MjlrOVhEa0xHellfV3VibHptYi00ZlNVRWIzdV9meC05QW1jczJkU0dxdWFN?oc=5",
+      "https://www.korea.kr/",
+      "https://www.hometax.go.kr/",
+      "https://www.naver.com/",
+      "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BNjJ3RjUybmt4VnFxM2hxVDZnUzNzMDNKUDVQMUxvRTFRdHoteXdyU0p2Vko0aEJEQnpvRG5JZ2tQUlRod1p3R0RsSVVQYmhUeWJybkRSbUFKYkxGRXpkOXAwNjh2RDdrSi1WRw?oc=5",
+      "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qeHkzZ2ZjemlrVVd4MmFvdzE3NzhKbXhVdk9nNGhFd24xRlVhWTJTRmRNaENUc3JBV0w2UWwzWUNEQlNEeEdYV0lnWjg5cFZ3aFl3bmZoTFM1OHc?oc=5",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdUZDai1Fc3ZXMWx4cl9ZNUNXOU9MOXVReVhyZTgtRlpNdWRQdFV3aFEzTklZaUVCMW9RYVEyeFh0TVRpa2NEMlFqdEZWQl9RTVJGX2tsbUxzTnJBOUJ0X0RiTTlFRTllM2NyV3RrZzVBVHNvYlNuWVlRRGFfT053Z0JHcDRaM2x6bzZGa0hn?oc=5",
+      "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4aU93a0RNSHQ2b3E2WXZPNkhVTHJ2cnpqeG9zX3AtLVhhSEt2bkV1RGRXRkhRY3NZSUxzOHVWYm9yT1N5c1ZubUQ4NGJVWGVvU2FHSQ?oc=5",
+      "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wajVONGdjSWl2U29zOF82RFY2QUJjLVhMUWVFT2tTclpkZWg5YnFXemhyVm85eHktcTZ4WEdSckVSeFNlSDc3VFFKV29Hd3BQVjBzZGFLbjJGcF81b0tIeUdWV0xOT1YwZUVTV1N5MA?oc=5",
+      "https://www.snu.ac.kr/",
+      "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlQmFPR3Q3QUtuMmRhVjJwT0hwajdpeG1fVVNGLS00aVU2eHkyUXVWU0owQ08xZE9PQUpiM3lKWmFnd3VuRkkyV3BvLTl3Qk0xNFlEMXRnSHFPY2pXVVhTUUtPaS1VVzA?oc=5",
+      "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uQkp6d2NwMFBKNFcycDdQYkdrWUdCaFhtcVV5VFFseHJwVzN1MkcweEptSFI4OFFVU0V4MFNOa1lMSUJGdVZCQnVqZ3B4YlJ2VldHNnkyZ2tKRHNPdGNHaVJGMERoTjBaaTl0ZWJwdUw?oc=5",
+      "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeUhJVVdqTmVsY2x0bW5LX3Rwejg2VTRNZmlCdDFlalBfTm9lTWRoS1p4Z3ZLWUhMamwwclpQSUc4bHVhZ0pucFF1VWJaZnFWUm9YTGdNSXp3YlRzQlU1RWxsVFFLeFRvRjdQMEdTYVpic1hqQ1gyWWdrbC13V282RVltRWpKNGVSdDJuUjZBamo?oc=5",
+      "https://www.kbstar.com/",
+      "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14MXVqQkF1bEY4WEtUdjRjRWpISG56dTJLMXdha0tIUUIzSm9IbW55aURwbzBSamFkT0JaaUZZczliUE80MUoxczgyRno4WlZxQ2NNdGR4dTlzdw?oc=5",
+      "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZZW43ZWN0R0N4dzA4aERaRTUtMnF5SWhfeGFCX3NfLWNDX0h2aGNlV0Yzem5ZcTFMUzVwTlVGNEZXOTVPWUJBaV8ybzVkRjg?oc=5"
+    ],
+    "static_urls": [
+      "https://www.daum.net/",
+      "https://www.hometax.go.kr/",
+      "https://www.naver.com/",
+      "https://www.kbstar.com/",
+      "https://www.korea.kr/",
+      "https://www.snu.ac.kr/",
+      "https://www.coupang.com/",
+      "https://www.kakao.com/"
+    ]
+  }
+}
